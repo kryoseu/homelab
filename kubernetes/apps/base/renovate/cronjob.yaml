@@ -18,7 +18,7 @@ spec:
             seccompProfile:
               type: RuntimeDefault
           containers:
-            - image: renovate/renovate:45.5.1
+            - image: renovate/renovate:45.6.0
               name: renovate-bot
               args:
                 - kryoseu/homelab
