@@ -31,7 +31,7 @@ spec:
             sizeLimit: 10Gi
       containers:
         - name: plex-server
-          image: plexinc/pms-docker:1.43.6.11085-d1e52e169
+          image: plexinc/pms-docker:1.43.6.11212-fa660d0cd
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 32400
