@@ -13139,7 +13139,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: cert-manager-cainjector
-          image: "quay.io/jetstack/cert-manager-cainjector:v1.21.3"
+          image: "quay.io/jetstack/cert-manager-cainjector:v1.22.0"
           imagePullPolicy: IfNotPresent
           args:
             - --v=2
@@ -13202,7 +13202,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: cert-manager-controller
-          image: "quay.io/jetstack/cert-manager-controller:v1.21.3"
+          image: "quay.io/jetstack/cert-manager-controller:v1.22.0"
           imagePullPolicy: IfNotPresent
           args:
             - --v=2
@@ -13284,7 +13284,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: cert-manager-webhook
-          image: "quay.io/jetstack/cert-manager-webhook:v1.21.3"
+          image: "quay.io/jetstack/cert-manager-webhook:v1.22.0"
           imagePullPolicy: IfNotPresent
           args:
             - --v=2
