@@ -52,7 +52,7 @@ spec:
           - 10.2.0.1
       initContainers:
         - name: gluetun
-          image: qmcgaw/gluetun:v3.41.3
+          image: qmcgaw/gluetun:v3.41.4
           restartPolicy: Always
           securityContext:
             capabilities:
